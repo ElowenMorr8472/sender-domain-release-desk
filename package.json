@@ -1,0 +1,24 @@
+{
+  "name": "sender-domain-release-desk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Typed release diagnostics for a developer-tools sending domain.",
+  "scripts": {
+    "dev": "node --experimental-strip-types src/release_desk.ts",
+    "preview": "node --experimental-strip-types scripts/release_preview.ts",
+    "test": "node --experimental-strip-types --test src/sender_domain_release.test.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "engines": {
+    "node": ">=22.6"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.7.3"
+  },
+  "license": "MIT"
+}
